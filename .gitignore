@@ -1,0 +1,4 @@
+node_modules
+output/covers/*
+.DS_Store
+.eslintcache
