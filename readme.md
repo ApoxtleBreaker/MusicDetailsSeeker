@@ -28,12 +28,13 @@ MusicDetailSeeker 是一个用于获取和展示音乐详细信息的命令行�
 git clone https://github.com/yourusername/MusicDetailSeeker.git
 cd MusicDetailSeeker
 npm install
-```F:\.radio video\MUSIC\歌单\output
+```
 
 ## 使用
 
 ```bash
 node ./batchSearch.js
+node ./downloadCover.js
 ```
 ## 贡献
 
